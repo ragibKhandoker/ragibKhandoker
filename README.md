@@ -1,4 +1,4 @@
-<!-- <div align="center">
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=160&section=header&text=Assalamualaikum&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=I%20am%20Khandoker%20Md.%20Ragib%20Ahsan&descAlignY=62&descAlign=50&descSize=20" width="100%" alt="Header" />
 </div>
 
@@ -72,10 +72,6 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=16&fontAlignY=65&desc=Let%27s%20connect%20and%20build%20something%20amazing%20together&descAlignY=50&descAlign=50" width="100%" alt="Footer" />
 </div> -->
-<!-- ============================================================
-  GitHub Profile README — Khandoker Md. Ragib Ahsan
-  Setup: replace every YOUR_USERNAME with your GitHub username,
-  then put this file in the repo named exactly like your username.
-============================================================ -->
+
 
 
